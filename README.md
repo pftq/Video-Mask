@@ -10,7 +10,8 @@ You may also find these useful (one-click to download all [here](https://drive.g
 • [Video Color Match](https://github.com/pftq/VideoColorMatch) (correcting color grading drift)\
 • [Video Splicer](https://github.com/pftq/Video-Splicer) (trim or join MP4s without re-encoding)\
 • [Screencaps Generator](https://github.com/pftq/Screencaps-Generator) (smart screencaps selection + gallery grid sheet)\
-• [Video To Selective Color](https://github.com/pftq/Video-To-Selective-Color) (selectively leave things in color on black-and-white video)
+• [Video To Selective Color](https://github.com/pftq/Video-To-Selective-Color) (selectively leave things in color on black-and-white video)\
+• [Video Player](https://github.com/pftq/Video-Player) (extremely fast, no bloat, stripped-down from other tools)
 
 Made mainly to complement the VideoFrameSync and VideoColorMatch tools I also have that can work with masks (such as for the WAN VACE Masking workflow I created [here](https://civitai.com/models/1536883/wan-vace-masking-and-extension-seamlessly-extend-join-and-auto-fill-existing-videos-while-maintaining-motion)).  I used to use Adobe Premiere and After Effects to manually draw masks + apply the feathering/fade-in, but it's so heavy and slow.  This tool loads up in seconds and is very fast, doesn't lag.
 
